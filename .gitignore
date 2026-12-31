@@ -1,0 +1,5 @@
+.DS_Store
+out/
+secrets.json
+data/words.backup-*.json
+assets/music/
